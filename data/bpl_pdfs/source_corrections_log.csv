@@ -1,0 +1,5 @@
+fiscal_year,quarter,branch,metric,printed,corrected,why
+FY17,Q3,hyde park,visitors,245055.0,24055.0,"extra digit; 24,055 makes reach add up and the visitors total (900,760) match"
+FY17,Q4,copley,wireless,,91333.0,"cell prints '91,27333' (unreadable); 91,333 makes reach add up and the wireless total (127,848) match"
+FY17,Q4,west roxbury,visitors,29259.0,20457.0,"repeats West End's value; 20,457 makes reach add up and the visitors total (933,206) match"
+FY18,Q3,adams,reach,36361.0,36661.0,reach is 300 below the sum of its parts and the printed reach total is exactly 300 higher than the column sum

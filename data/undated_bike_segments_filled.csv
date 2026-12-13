@@ -1,0 +1,5 @@
+priority,street_name,segment_id,facility_code,facility_group,jurisdiction,approx_length_km,lon,lat,maps_link,year_installed,source_or_note
+1 - path,East First Street Path,3234,SUPM,path,5,0.61,-71.028778,42.338313,"https://www.google.com/maps?q=42.338313,-71.028778",2017,"East First Street Path = South Boston ""First St. bike path"", opened 2017 (Massport); matched by street name and location - verify on map"
+1 - path,Neponset River Trail,3318,SUP,path,3,0.619,-71.09139,42.267835,"https://www.google.com/maps?q=42.267835,-71.091390",2018,"Neponset Greenway Central Ave (Milton) to Mattapan Square incl. Harvest River Bridge, completed 2018; matched by location only - verify on map"
+1 - path,Neponset River Trail,3319,SUP,path,3,0.025,-71.089971,42.269876,"https://www.google.com/maps?q=42.269876,-71.089971",2018,same section as 3318; matched by location only - verify on map
+1 - path,Neponset River Trail,3473,SUP,path,3,0.464,-71.087548,42.269588,"https://www.google.com/maps?q=42.269588,-71.087548",2018,same section as 3318; matched by location only - verify on map
